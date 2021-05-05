@@ -128,10 +128,3 @@ If their physical server provider is the same company as the DNS provider itself
 providers:
   - name: Self
 ```
-
-If their physical server provider cannot be determined, set:
-
-```yaml
-providers:
-  - name: Unknown
-```
