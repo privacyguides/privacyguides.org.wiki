@@ -60,7 +60,7 @@ In the **IDs** tab:
 
 1. ☑ Remove unused IDs
 2. ☐ Shorten IDs
-3. Prefix shortened IDs with:
+3. Prefix shortened IDs with: `leave blank`
 4. ☑ Preserve manually created IDs not ending with digits
-5. Preserve the following IDs:
-6. Preserve IDs starting with:
+5. Preserve the following IDs: `leave blank`
+6. Preserve IDs starting with: `leave blank`
