@@ -34,6 +34,7 @@ This discussion [#231](https://github.com/privacyguides/privacyguides.org/discus
 ## DNS
 
 - Must support DNSSEC
+- Must have anycast
 
 ## VPNs
 
