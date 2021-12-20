@@ -17,7 +17,7 @@ This discussion [#231](https://github.com/privacyguides/privacyguides.org/discus
 
 - HTTPS-only mode
 - Isolation/Partition (like FPI)
-- TLS 1.0/1.1 are disable by default
+- TLS 1.0/1.1 are disabled by default
 
 ### Privacy Features
 
