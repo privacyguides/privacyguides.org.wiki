@@ -23,6 +23,8 @@ optipng -o7 file.png
 
 ### SVG
 
+
+#### Inkscape
 [Scour](https://github.com/scour-project/scour) all SVG images.
 
 In Inkscape:
@@ -64,3 +66,23 @@ In the **IDs** tab:
 4. ☑ Preserve manually created IDs not ending with digits
 5. Preserve the following IDs: `leave blank`
 6. Preserve IDs starting with: `leave blank`
+
+
+#### CLI
+
+The same can be achieved with the [Scour](https://github.com/scour-project/scour) command:
+
+```
+scour --set-precision=5 \
+      --create-groups \
+      --renderer-workaround \
+      --remove-descriptive-elements \
+      --enable-comment-stripping \
+      --enable-viewboxing \
+      --indent=space \
+      --nindent=1 \
+      --no-line-breaks \
+      --enable-id-stripping \
+      --protect-ids-noninkscape \
+      input.svg output.svg
+```
