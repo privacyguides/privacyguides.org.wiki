@@ -35,6 +35,7 @@ This discussion [#231](https://github.com/privacyguides/privacyguides.org/discus
 
 - Must support DNSSEC
 - Must have anycast
+- QNAME Minimization
 
 ## VPNs
 
