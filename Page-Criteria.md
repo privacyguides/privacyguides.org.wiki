@@ -29,7 +29,7 @@ This discussion [#231](https://github.com/privacyguides/privacyguides.org/discus
 ## Search Engines
 
 - Must not do targeted advertising
-- Must not IP address log
+- Must not log IP addresses
 
 ## DNS
 
