@@ -44,4 +44,5 @@ This discussion [#231](https://github.com/privacyguides/privacyguides.org/discus
 ## Mobile Operating Systems
 
 - Must support verified boot on at least some of the targeted devices
+- Must ship production builds
 - Must have encryption at rest
