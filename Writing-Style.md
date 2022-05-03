@@ -28,6 +28,12 @@ We're writing _for_ a wide variety of people, but we are writing _to_ the person
 
 https://www.plainlanguage.gov/guidelines/audience/address-the-user/
 
+### Avoid "users"
+
+Avoid calling people "users", in favor of "people", or a more specific description of the group of people you are writing for.
+
+https://github.com/orgs/privacyguides/discussions/1080
+
 ## Organizing content
 
 Organization is key. Content should flow from most to least important information, and use headers as much as needed to logically separate different ideas.
