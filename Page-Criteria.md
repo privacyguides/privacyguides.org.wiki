@@ -39,7 +39,7 @@ This discussion [#231](https://github.com/privacyguides/privacyguides.org/discus
 - Freely configurable search engine
 - Full telemetry opt-out
 - Urlbar suggestions can be disabled
-- Delete cookies,localStorage,histroy,... on close
+- Delete cookies, local storage, and history on close
 
 ## Search Engines
 
