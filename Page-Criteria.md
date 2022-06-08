@@ -61,3 +61,9 @@ This discussion [#231](https://github.com/privacyguides/privacyguides.org/discus
 - Must support verified boot on at least some of the targeted devices
 - Must ship production builds
 - Must have encryption at rest
+
+## Mobile apps
+
+Mobile apps must meet minimum criteria to be listed in Google Play, iOS in regard to security and permissions.
+
+Exceptions are allowed for apps which are refused not due to what permission the app requests, but something else e.g. NewPipe.
