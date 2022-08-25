@@ -4,10 +4,11 @@ If you make changes to this website on GitHub.com's web editor directly, you sho
 
 You can use an existing SSH key for signing, or [create a new one](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent).
 
-1. 
+1. Configure your Git client to sign commits and tags by default (remove `--global` to only sign by default for this repo):
    ```
    git config --global commit.gpgsign true
    git config --global gpg.format ssh
+   git config --global tag.gpgSign true
    ```
 2. Copy your SSH public key to your clipboard, for example:
    ```
