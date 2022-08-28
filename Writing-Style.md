@@ -1,5 +1,3 @@
-DRAFT
-
 # Rules for grammar and style
 
 Privacy Guides is written in American English, and you should refer to [APA Style guidelines](https://apastyle.apa.org/style-grammar-guidelines/grammar) when in doubt.
